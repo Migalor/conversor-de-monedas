@@ -23,6 +23,7 @@ El usuario puede elegir una divisa de origen, una divisa de destino y la cantida
 
 ## 📌 Ejemplo de uso
 
+```
 ****************************
 Bienvenido al conversor de monedas
 Elija entre nuestras divisas:
@@ -35,7 +36,7 @@ Escriba divisa de origen (EJ: USD): USD
 Escriba divisa destino (EJ: EUR): EUR
 Escriba cantidad que desea convertir: 100
 100.00 USD = 91.23 EUR
-
+```
 ---
 
 ## ❗ Posibles errores
